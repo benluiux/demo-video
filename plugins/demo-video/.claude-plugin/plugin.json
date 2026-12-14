@@ -1,0 +1,10 @@
+{
+  "name": "demo-video",
+  "description": "Directs a short narrated demo video of a web app feature from real staging screens: question rounds, one storyboard approval, then stills, cursor clips, an animated story intro, AI voices, music, captions and a presenter kit.",
+  "version": "2.0.0",
+  "author": {
+    "name": "Benjamin Lui"
+  },
+  "license": "MIT",
+  "keywords": ["video", "demo", "showcase", "walkthrough", "product-tour", "deepgram", "ffmpeg"]
+}

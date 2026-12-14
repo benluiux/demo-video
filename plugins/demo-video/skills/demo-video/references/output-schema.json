@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Demo video output",
+  "type": "object",
+  "required": ["status"],
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "const": "delivered" } } },
+      "then": { "required": ["slug", "environment", "master_path", "share_path", "srt_path", "duration_seconds", "storyboard_version", "scenes"] }
+    },
+    {
+      "if": { "properties": { "status": { "const": "stopped" } } },
+      "then": { "required": ["slug", "stop_condition", "stop_reason"] }
+    }
+  ],
+  "properties": {
+    "status": {
+      "enum": ["awaiting_approval", "delivered", "stopped"],
+      "description": "awaiting_approval = the storyboard message is sent; stopped = one of the four stop conditions in SKILL.md hit after approval"
+    },
+    "slug": { "type": "string" },
+    "environment": { "type": "string", "description": "The test environment base URL the stills came from, plus the release tag or PR" },
+    "storyboard_version": { "type": "integer", "description": "The version the person approved" },
+    "master_path": { "type": "string", "description": "1080p master" },
+    "share_path": { "type": "string", "description": "H.264 MP4 under 28 MB, for Slack" },
+    "srt_path": { "type": "string" },
+    "review_url": { "type": "string", "description": "The Artifact review page, when the person was not at this Mac" },
+    "duration_seconds": { "type": "number" },
+    "voice": { "type": "string", "description": "Deepgram model, e.g. aura-2-delia-en" },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["scene", "kind"],
+        "properties": {
+          "scene": { "type": "string" },
+          "kind": { "enum": ["still", "before_after", "card"] },
+          "url": { "type": "string" }
+        }
+      }
+    },
+    "test_data_created": { "type": "array", "items": { "type": "string" }, "description": "Records created on the test environment for the video" },
+    "adaptations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["scene", "what_changed", "why"],
+        "properties": {
+          "scene": { "type": "string" },
+          "what_changed": { "type": "string" },
+          "why": { "type": "string" }
+        }
+      }
+    },
+    "stop_condition": { "enum": [1, 2, 3, 4] },
+    "stop_reason": { "type": "string" }
+  }
+}

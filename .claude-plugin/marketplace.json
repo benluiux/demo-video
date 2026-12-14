@@ -1,0 +1,15 @@
+{
+  "name": "demo-video",
+  "owner": {
+    "name": "Benjamin Lui"
+  },
+  "description": "Claude Code plugin for narrated demo videos of web app features.",
+  "plugins": [
+    {
+      "name": "demo-video",
+      "source": "./plugins/demo-video",
+      "description": "Narrated demo videos of web app features, made by Claude from real staging screens.",
+      "version": "2.0.0"
+    }
+  ]
+}

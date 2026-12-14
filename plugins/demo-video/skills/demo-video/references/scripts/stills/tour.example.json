@@ -1,0 +1,46 @@
+{
+  "_about": "A small example. Keys that start with _ are comments. See references/stills-tour.md for every key.",
+  "name": "saved-filters",
+  "window_label": "app.staging.example.com",
+  "stills": "stills",
+  "before_stills": "before",
+  "voice": "voice",
+  "lines": "script/lines.json",
+  "out": "render",
+  "still_size": [1568, 678],
+  "theme": {"accent": [79, 110, 247]},
+  "scenes": [
+    {"_about": "The problem, told by a narrator (I1, I3) and a second voice (I2).",
+     "story": [
+       {"type": "avatar", "x": 430, "y": 430, "scale": 1.25, "name": "Dana  ·  Support", "frown_at_line": "I3"},
+       {"type": "card", "x": 1250, "y": 430, "title": "Orders", "subtitle": "Filters reset every visit",
+        "rows": [["Status", "Open"], ["Region", "EU"], ["Owner", "Me"]], "at": 0.4, "until_line": "I3"},
+       {"type": "bubble", "text": "Not again…", "x": 560, "y": 170, "at_line": "I2", "until_line": "I3"},
+       {"type": "stamp", "text": "SET IT AGAIN", "x": 1250, "y": 430, "at_line": "I3", "at_offset": 0.6},
+       {"type": "title", "text": "There has to be a better way.", "at_line": "I3", "at_end": true, "at_offset": 0.3}
+     ],
+     "voices": [{"key": "I1", "gap": 0.4}, {"key": "I2", "gap": 0.6}, {"key": "I3"}], "hold": 1.2,
+     "scratch": "I3"},
+
+    {"card": ["Saved filters", "Set them once, find them every time"], "dur": 3.4, "chime": 0.3, "music_start": true,
+     "overlays": [{"emoji": ":spark", "anim": "sparkle", "x": 960, "y": 300, "size": 40, "count": 6, "at": 0.4, "sound": false}]},
+
+    {"still": "01-filters", "key": "S01", "url": "https://app.staging.example.com/orders",
+     "z": [1.0, 1.15], "ring": [116, 212, 1256, 260],
+     "overlays": [{"chapter": "Save a filter"}]},
+
+    {"clip": "clips/S02", "key": "S02", "url": "https://app.staging.example.com/orders", "drop": [9],
+     "overlays": [{"chapter": "Save a filter"},
+                  {"emoji": ":check", "anim": "check", "at_frame": -1, "x": 1500, "y": 830, "size": 70}]},
+
+    {"before": "B03-orders", "key": "B03", "url": "https://app.example.com/orders"},
+    {"after": "03-orders", "key": "S03", "url": "https://app.staging.example.com/orders",
+     "z": [1.0, 1.12], "ring": [116, 212, 1256, 260]},
+
+    {"list": [[":check", "Saved per person"], [":check", "Shared with one click"], [":check", "Works on every list"]],
+     "title": "What you get", "key": "S04", "list_at": 1.2, "gap": 1.4},
+
+    {"card": ["Thanks for watching!", "Saved filters are live today"], "key": "S05",
+     "overlays": [{"emoji": ":confetti", "anim": "confetti2", "x": 960, "y": 640, "size": 1, "at": 1.0}]}
+  ]
+}
