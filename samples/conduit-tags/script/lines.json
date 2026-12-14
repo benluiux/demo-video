@@ -1,0 +1,14 @@
+{
+  "I1": "Conduit has posts on lots of different topics.",
+  "I2": "I only want the JavaScript posts. Where are they?",
+  "I3": "So, Conduit has tags.",
+  "S01": "Every topic is a tag, listed right here under Popular Tags.",
+  "S02": "One click on a tag, and the feed shows only that topic.",
+  "S03": "A new tab shows the filter you picked, so you always know what you're looking at.",
+  "S04": "And if the feed ever fails to load, it stays stuck on loading articles.",
+  "S04b": "One reload brings it right back.",
+  "S05": "Every article shows its tags too, right under the text.",
+  "P1": "Found them. Just the JavaScript ones.",
+  "P2": "From a full feed, to one topic, in one click.",
+  "C1": "Made with the demo video plugin for Claude Code. Thanks to the RealWorld project for the app."
+}

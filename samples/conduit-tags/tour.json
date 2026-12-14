@@ -1,0 +1,330 @@
+{
+ "_about": "Sample made with the demo-video plugin: Conduit (RealWorld demo app, MIT), find articles by tag.",
+ "name": "conduit-tags",
+ "window_label": "demo.realworld.show",
+ "stills": "stills",
+ "voice": "voice",
+ "lines": "script/lines.json",
+ "out": "render",
+ "still_size": [
+  1568,
+  734
+ ],
+ "theme": {
+  "accent": [
+   92,
+   184,
+   92
+  ]
+ },
+ "scenes": [
+  {
+   "_about": "Opening card with a chime, no speech.",
+   "card": [
+    "Find posts by tag",
+    "Conduit, the RealWorld demo app"
+   ],
+   "icon": "🏷️",
+   "dur": 3.2,
+   "chime": 0.3
+  },
+  {
+   "_about": "Story intro: the narrator (I1, I3) and a reader (I2).",
+   "story": [
+    {
+     "type": "avatar",
+     "x": 470,
+     "y": 450,
+     "scale": 1.2,
+     "name": "Sam  ·  Reader",
+     "frown_at_line": "I2",
+     "frown_for": 1.5
+    },
+    {
+     "type": "card",
+     "x": 1320,
+     "y": 430,
+     "title": "Conduit",
+     "subtitle": "Global Feed",
+     "rows": [
+      "Machine learning for developers",
+      "Scalable APIs with Node.js",
+      "React Hooks best practices",
+      "Learn JavaScript efficiently"
+     ],
+     "at": 0.4,
+     "until_line": "I3",
+     "until_end": true
+    },
+    {
+     "type": "bubble",
+     "text": "Where are the JavaScript posts?",
+     "x": 540,
+     "y": 170,
+     "tail": "left",
+     "at_line": "I2",
+     "until_line": "I3"
+    },
+    {
+     "type": "chip",
+     "text": "# javascript",
+     "style": "accent",
+     "x": 1320,
+     "y": 800,
+     "size": 44,
+     "at_line": "I3",
+     "at_offset": 0.2,
+     "enter": "pop",
+     "bob": 6
+    }
+   ],
+   "voices": [
+    {
+     "key": "I1",
+     "gap": 0.4
+    },
+    {
+     "key": "I2",
+     "gap": 0.5
+    },
+    {
+     "key": "I3"
+    }
+   ],
+   "hold": 0.8,
+   "trans": "fade",
+   "xf": 0.5
+  },
+  {
+   "still": "01-home",
+   "key": "S01",
+   "url": "https://demo.realworld.show/",
+   "z": [
+    1.0,
+    1.15
+   ],
+   "ring": [
+    1046,
+    226,
+    1226,
+    480
+   ],
+   "paint": [
+    [
+     1168,
+     708,
+     1204,
+     734
+    ]
+   ],
+   "music_start": true,
+   "trans": "fade",
+   "xf": 0.5,
+   "overlays": [
+    {
+     "chapter": "Find a topic",
+     "icon": "🔎"
+    }
+   ]
+  },
+  {
+   "clip": "clips/S02",
+   "key": "S02",
+   "url": "https://demo.realworld.show/tag/javascript",
+   "overlays": [
+    {
+     "chapter": "Filter the feed"
+    }
+   ]
+  },
+  {
+   "still": "02-tag-feed",
+   "key": "S03",
+   "url": "https://demo.realworld.show/tag/javascript",
+   "z": [
+    1.0,
+    1.15
+   ],
+   "ring": [
+    410,
+    230,
+    512,
+    266
+   ],
+   "paint": [
+    [
+     1486,
+     688,
+     1518,
+     724
+    ]
+   ],
+   "overlays": [
+    {
+     "chapter": "Filter the feed"
+    }
+   ]
+  },
+  {
+   "still": "04-failure",
+   "key": "S04",
+   "url": "https://demo.realworld.show/tag/javascript",
+   "z": [
+    1.0,
+    1.12
+   ],
+   "ring": [
+    306,
+    282,
+    428,
+    308
+   ],
+   "trans": "fade",
+   "overlays": [
+    {
+     "chapter": "If it fails"
+    },
+    {
+     "tag": "Simulated failure",
+     "at": 0.3
+    },
+    {
+     "emoji": ":alert",
+     "anim": "alert",
+     "x": 1500,
+     "y": 830,
+     "size": 80,
+     "at_line": "S04",
+     "at_offset": 1.2
+    }
+   ]
+  },
+  {
+   "still": "02-tag-feed",
+   "key": "S04b",
+   "url": "https://demo.realworld.show/tag/javascript",
+   "z": [
+    1.0,
+    1.06
+   ],
+   "paint": [
+    [
+     1486,
+     688,
+     1518,
+     724
+    ]
+   ],
+   "trans": "fade",
+   "overlays": [
+    {
+     "chapter": "If it fails"
+    },
+    {
+     "emoji": ":retry",
+     "anim": "retry",
+     "x": 1500,
+     "y": 830,
+     "size": 80,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "still": "03-article",
+   "key": "S05",
+   "url": "https://demo.realworld.show/article/how-to-learn-javascript-efficiently",
+   "z": [
+    1.0,
+    1.1
+   ],
+   "ring": [
+    502,
+    702,
+    808,
+    732
+   ],
+   "paint": [
+    [
+     1476,
+     688,
+     1508,
+     724
+    ]
+   ],
+   "trans": "slideleft",
+   "xf": 0.6,
+   "overlays": [
+    {
+     "chapter": "Read the post",
+     "icon": "📖"
+    }
+   ]
+  },
+  {
+   "_about": "Payoff: the reader (P1), then the narrator (P2).",
+   "story": [
+    {
+     "type": "avatar",
+     "x": 470,
+     "y": 450,
+     "scale": 1.2,
+     "name": "Sam  ·  Reader"
+    },
+    {
+     "type": "bubble",
+     "text": "Found them!",
+     "x": 620,
+     "y": 170,
+     "tail": "left",
+     "at_line": "P1"
+    },
+    {
+     "type": "text",
+     "text": "From a full feed\nto one topic, in one click",
+     "size": 60,
+     "bold": true,
+     "color": "accent",
+     "align": "center",
+     "x": 1260,
+     "y": 430,
+     "at_line": "P2",
+     "enter": "slide"
+    },
+    {
+     "type": "sticker",
+     "emoji": ":spark",
+     "size": 60,
+     "x": 1560,
+     "y": 330,
+     "at_line": "P2",
+     "at_offset": 0.8
+    }
+   ],
+   "voices": [
+    {
+     "key": "P1",
+     "gap": 0.5
+    },
+    {
+     "key": "P2"
+    }
+   ],
+   "hold": 0.6,
+   "trans": "fade",
+   "xf": 0.5
+  },
+  {
+   "_about": "Credit card with a short spoken thanks.",
+   "card": [
+    "Made with demo-video",
+    "A Claude Code plugin  ·  App: Conduit, the RealWorld demo (MIT)"
+   ],
+   "icon": "🎬",
+   "key": "C1",
+   "hold": 1.2,
+   "trans": "fade",
+   "xf": 0.6
+  }
+ ]
+}

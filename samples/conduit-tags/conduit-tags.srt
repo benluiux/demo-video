@@ -1,0 +1,48 @@
+1
+00:00:03,250 --> 00:00:06,226
+Conduit has posts on lots of different topics.
+
+2
+00:00:06,626 --> 00:00:09,914
+I only want the JavaScript posts. Where are they?
+
+3
+00:00:10,414 --> 00:00:12,478
+So, Conduit has tags.
+
+4
+00:00:14,083 --> 00:00:18,331
+Every topic is a tag, listed right here under Popular Tags.
+
+5
+00:00:19,117 --> 00:00:22,765
+One click on a tag, and the feed shows only that topic.
+
+6
+00:00:23,550 --> 00:00:27,678
+A new tab shows the filter you picked, so you always know what you're looking at.
+
+7
+00:00:28,483 --> 00:00:32,899
+And if the feed ever fails to load, it stays stuck on loading articles.
+
+8
+00:00:33,683 --> 00:00:35,747
+One reload brings it right back.
+
+9
+00:00:36,550 --> 00:00:40,174
+Every article shows its tags too, right under the text.
+
+10
+00:00:40,983 --> 00:00:43,647
+Found them. Just the JavaScript ones.
+
+11
+00:00:44,147 --> 00:00:47,075
+From a full feed, to one topic, in one click.
+
+12
+00:00:48,483 --> 00:00:54,051
+Made with the demo video plugin for Claude Code. Thanks to the RealWorld project for the app.
+

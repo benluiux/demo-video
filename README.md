@@ -3,6 +3,16 @@
 A Claude Code plugin that makes a short **narrated demo video** of a web app feature, from real screens
 of your test or staging environment.
 
+![Sample: find posts by tag in Conduit](samples/conduit-tags/conduit-tags.gif)
+
+**Sample video with sound (56 s):**
+
+https://github.com/user-attachments/assets/28d6a7b8-5419-46a5-be24-be9565636bee
+
+Download: [samples/conduit-tags/conduit-tags.mp4](samples/conduit-tags/conduit-tags.mp4). It shows tag filtering in [Conduit](https://demo.realworld.show), the RealWorld demo app (MIT).
+It was made with this plugin from one prompt and a few answers. Its [`tour.json`](samples/conduit-tags/tour.json)
+is a full example.
+
 You say "make a demo video of the new export button on staging". Claude asks you questions until it
 understands the audience, the message and the length, finds out who asked for the feature and why, sends you
 a storyboard of real screenshots with voice samples, and after one "approve" makes the whole video on its own:
@@ -89,6 +99,7 @@ plugins/demo-video/
     phases/01..05                 intake → capture → voice → build → QA and delivery
     references/                   storytelling, learnings, tour.json docs, voice, toolchain, presenter kit
     references/scripts/           build_tour.py (Pillow + ffmpeg), music, pairs, mask, Deepgram voice scripts
+samples/conduit-tags/             a sample video, its GIF, captions, tour.json and script
 ```
 
 ## License
